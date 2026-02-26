@@ -9,3 +9,7 @@
             count--;
             document.getElementById("counter").innerText = count;
         }
+        function reset() {
+            count = 0;
+            document.getElementById("count").innerText = count;
+        }
